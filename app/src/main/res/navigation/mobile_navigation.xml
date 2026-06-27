@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.your.package.name.ui.home.HomeFragment"
+        android:label="@string/menu_home" />
+
+    <fragment
+        android:id="@+id/nav_location"
+        android:name="com.your.package.name.ui.location.LocationFragment"
+        android:label="@string/menu_location" />
+
+    <fragment
+        android:id="@+id/nav_sos_history"
+        android:name="com.your.package.name.ui.sos.SosHistoryFragment"
+        android:label="@string/menu_sos_history" />
+</navigation>

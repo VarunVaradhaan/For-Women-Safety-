@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Shield with star -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,40 L40,50 L40,80 C40,100 50,120 60,125 C70,120 80,100 80,80 L80,50 L60,40z"/>
+    
+    <!-- Star inside shield -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M60,55 L63,65 L73,65 L65,71 L68,81 L60,75 L52,81 L55,71 L47,65 L57,65z"/>
+</vector> 

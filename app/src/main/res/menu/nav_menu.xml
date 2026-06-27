@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+        
+        <item
+            android:id="@+id/nav_emergency_contacts"
+            android:icon="@drawable/ic_contacts"
+            android:title="@string/menu_emergency_contacts" />
+            
+        <item
+            android:id="@+id/nav_location_tracking"
+            android:icon="@drawable/ic_location"
+            android:title="@string/menu_location_tracking" />
+            
+        <item
+            android:id="@+id/nav_safe_zones"
+            android:icon="@drawable/ic_security"
+            android:title="@string/menu_safe_zones" />
+            
+        <item
+            android:id="@+id/nav_volunteers"
+            android:icon="@drawable/ic_people"
+            android:title="@string/menu_volunteers" />
+            
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_person"
+            android:title="@string/menu_profile" />
+    </group>
+</menu> 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Women Safety App</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="nav_header_title">Women Safety App</string>
+    <string name="nav_header_subtitle">Stay Safe, Stay Connected</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    
+    <!-- Menu Items -->
+    <string name="menu_home">Home</string>
+    <string name="menu_contacts">Emergency Contacts</string>
+    <string name="menu_location">Location Tracking</string>
+    <string name="menu_sos_history">SOS History</string>
+    <string name="menu_emergency_contacts">Emergency Contacts</string>
+    <string name="menu_location_tracking">Location Tracking</string>
+    <string name="menu_safe_zones">Safe Zones</string>
+    <string name="menu_volunteers">Volunteers</string>
+    <string name="menu_profile">Profile</string>
+    
+    <!-- Buttons -->
+    <string name="sos_button">SOS</string>
+    <string name="profile">Profile</string>
+</resources>
